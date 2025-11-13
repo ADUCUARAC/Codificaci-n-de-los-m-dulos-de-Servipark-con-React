@@ -1,0 +1,28 @@
+/* Footer.css */
+/* Propósito: Define los estilos para el componente Footer. */
+
+.footer-servipark {
+    background-color: #708dc7; /* Mismo color azul que el Header */
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    margin-top: 40px; /* Espacio superior para separarlo del contenido */
+    border-top: 2px solid #708dc7; /* Línea sutil en la parte superior */
+}
+
+.footer-text {
+    margin: 5px 0; /* Pequeño margen vertical entre líneas de texto */
+    line-height: 1.5;
+}
+
+.footer-link {
+    color: #e0b0ff; /* Un morado más claro para los enlaces del footer */
+    text-decoration: none; /* Quita el subrayado por defecto de los enlaces */
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: #fff; /* Blanco al pasar el mouse por los enlaces */
+    text-decoration: underline; /* Subrayado al pasar el mouse */
+}

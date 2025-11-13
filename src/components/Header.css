@@ -1,0 +1,58 @@
+/* Header.css */
+/* Propósito: Define los estilos para el componente Header. */
+
+.header-servipark {
+    background-color: #708dc7; /* Color azul para el fondo */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    flex-direction: column; /* Cambiado a columna para apilar logo y nav */
+    align-items: center; /* Centra los elementos horizontalmente */
+    text-align: center;
+    border-bottom: 2px solid #708dc7; /* Línea sutil en la parte inferior */
+}
+
+.header-logo-container {
+    margin-bottom: 15px; /* Espacio entre el logo y los botones de navegación */
+}
+
+.header-logo {
+    width: 110px; /* Tamaño del logo */
+    height: 90px;
+    margin-bottom: 5px; /* Pequeño espacio debajo del logo */
+}
+
+.header-title {
+    font-size: 1.5em;
+    margin: 0;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+}
+
+.header-subtitle {
+    font-size: 0.9em;
+    margin-top: 5px;
+    opacity: 0.9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header-nav {
+    display: flex;
+    gap: 15px; /* Espacio entre los botones de navegación */
+}
+
+.nav-button {
+    background-color: #272f7a; /* Un azul oscuro para los botones */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease; /* Transición suave al pasar el mouse */
+}
+
+.nav-button:hover {
+    background-color: #868aaf; /* Color al pasar el mouse */
+}
